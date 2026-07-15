@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Sleepi",
+    "slug": "sleepi",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "scheme": "sleepi",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#081633",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#081633"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.sleepi.mobile",
+      "infoPlist": {
+        "NSHealthShareUsageDescription": "Sleepi reads your sleep analysis data from Apple Health (recorded by your Apple Watch) to score your nights and power the Sleep Championships.",
+        "NSHealthUpdateUsageDescription": "Sleepi never writes to Apple Health. This permission is only used if you enable optional two-way sync."
+      }
+    },
+    "android": {
+      "package": "app.sleepi.mobile",
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#081633"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-router"]
+  }
+}
